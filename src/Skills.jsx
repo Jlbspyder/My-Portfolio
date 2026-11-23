@@ -6,11 +6,11 @@ import {
   FaGitAlt,
   FaServer,
   FaNodeJs,
-  FaCloud,
   FaDocker,
   FaPython,
   FaAws
 } from "react-icons/fa";
+import { TbBrandThreejs } from "react-icons/tb";
 import { RiTailwindCssFill } from "react-icons/ri";
 import {
   SiMongodb,
@@ -23,6 +23,7 @@ import {
   SiNetlify,
   SiFigma,
   SiSupabase,
+  SiD3Dotjs,
   SiFastapi,
   SiPrisma
 } from "react-icons/si";
@@ -73,6 +74,14 @@ const Skills = ({ dark }) => {
         {
           stack: "FastAPI",
           icon: <SiFastapi />,
+        },
+        {
+          stack: "Three.js",
+          icon: <TbBrandThreejs />,
+        },
+        {
+          stack: "d3.js",
+          icon: <SiD3Dotjs />,
         },
         {
           stack: "TailwindCSS",

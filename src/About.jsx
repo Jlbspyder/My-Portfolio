@@ -40,11 +40,9 @@ const About = ({ dark }) => {
             >
               I’m a software engineer building React, TypeScript,
               Node.js and Python products for complex, data heavy teams. For the
-              past six years I’ve led the development of an HR and ERP platform
-              used by 200+ employees, from payroll and approvals to reporting
-              tables that render in under a second. I ship high quality,
-              maintainable software with clean architecture and practical
-              engineering solutions.
+              past six years I’ve led the development of an ERP platform serving 100s
+              of employees. I ship high quality, maintainable software with clean 
+              architecture and practical engineering solutions.
             </p>
             <div
               className={`flex items-center gap-4 mt-4 ${
