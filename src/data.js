@@ -16,7 +16,7 @@ const projects = [
     image:  "/voice-ai-assistant.png",
     liveDemo: true,
     privateCode: false,
-    description: "A full-stack voice-powered AI assistant that transcribes spoken questions, generates contextual text responses, detects silence automatically, and uses live web search to provide up to date answers.",
+    description: "A full-stack voice-text AI assistant that transcribes spoken and written questions, generates contextual text responses, detects silence automatically, and uses live web search to provide up to date answers.",
     stack: ["React", "TypeScript", "Node.js", "Express", "Supabase", "Groq API", "Tailwind CSS"],
     demo: "https://voice-text-app-nu.vercel.app",
     repo: "https://github.com/Jlbspyder/voice-text-app"
@@ -27,7 +27,7 @@ const projects = [
     image:  "/dessert-shop.png",
     liveDemo: true,
     privateCode: false,
-    description: "A production grade dessert shopping web app with full cart functionalities, PayPal integration, secure authentication, and an admin CMS dashboard for managing desserts.",
+    description: "An e-commerce website where customers can browse, order and purchase desserts and snacks online, featuring secure authentication, PayPal payments and an admin dashboard for managing products and orders.",
     stack: ["React", "JavaScript", "Redux Toolkit", "Node.js", "Express", "PayPal", "JWT"],
     demo: " https://dessert-shop.onrender.com/",
     repo: "https://github.com/Jlbspyder/Desserts-shop"
@@ -38,13 +38,13 @@ const projects = [
     image:  "/street_racer.png",
     liveDemo: true,
     privateCode: false,
-    description: "A browser-based 3D arcade racing game built with React, TypeScript, and Three.js. Drive through a 5 km city course, navigate traffic and bends, and use nitro to increase your speed.",
+    description: "A 3D arcade racing game built with React, TypeScript, and Three.js. Drive through a 5 km city course, navigate traffic and bends, and use nitro to increase your speed.",
     stack: ["React", "TypeScript", "Three.js", "Zustand", "React Three Fiber", "Drei.js", "NestJS"],
     demo: "https://street-racer-ten.vercel.app/",
     repo: "https://github.com/Jlbspyder/Street-Racer"
   },
     {
-    id: 4,
+    id: 5,
     name: "RSS Feed Aggregator",
     image:  "/rss-feed.png",
     liveDemo: true,
