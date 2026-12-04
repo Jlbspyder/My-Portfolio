@@ -10,6 +10,7 @@ import {
   FaPython,
   FaAws
 } from "react-icons/fa";
+import { DiRuby } from "react-icons/di";
 import { TbBrandThreejs } from "react-icons/tb";
 import { RiTailwindCssFill } from "react-icons/ri";
 import {
@@ -25,7 +26,8 @@ import {
   SiSupabase,
   SiD3Dotjs,
   SiFastapi,
-  SiPrisma
+  SiPrisma,
+  SiRubyonrails
 } from "react-icons/si";
 import { TbBrandReactNative, TbBrandMysql } from "react-icons/tb";
 
@@ -43,8 +45,8 @@ const Skills = ({ dark }) => {
           icon: <SiTypescript />,
         },
         {
-          stack: "Python",
-          icon: <FaPython />,
+          stack: "Ruby",
+          icon: <DiRuby />,
         },
       ],
     },
@@ -72,16 +74,12 @@ const Skills = ({ dark }) => {
           icon: <SiPrisma />,
         },
         {
-          stack: "FastAPI",
-          icon: <SiFastapi />,
+          stack: "Ruby on Rails",
+          icon: <SiRubyonrails />,
         },
         {
           stack: "Three.js",
           icon: <TbBrandThreejs />,
-        },
-        {
-          stack: "d3.js",
-          icon: <SiD3Dotjs />,
         },
         {
           stack: "TailwindCSS",
