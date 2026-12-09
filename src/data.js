@@ -11,27 +11,38 @@ const projects = [
   //   repo: "https://github.com/Jlbspyder/ERP_APP"
   // },
    {
+    id: 3,
+    name: "Project Learn",
+    image:  "/learn.png",
+    liveDemo: true,
+    privateCode: false,
+    description: "An AI-powered, visual learning platform that transforms recorded teacher lessons and educational materials into interactive explanations and personalized tutoring.",
+    stack: ["React", "TypeScript", "Zustand", "Express", "Prisma", "TanStack Query", "OpenAI API"],
+    demo: " https://project-learn-wvyh.onrender.com/",
+    repo: "https://github.com/Jlbspyder/Project-learn"
+  },
+   {
     id: 2,
-    name: "Voice AI Assistant",
+    name: "Voice-Text AI Assistant",
     image:  "/voice-ai-assistant.png",
     liveDemo: true,
     privateCode: false,
-    description: "A full-stack voice-text AI assistant that transcribes spoken and written questions, generates contextual text responses, detects silence automatically, and uses live web search to provide up to date answers.",
+    description: "A voice-text AI assistant that transcribes spoken and written questions, generates contextual text responses, detects silence automatically, and uses live web search.",
     stack: ["React", "TypeScript", "Node.js", "Express", "Supabase", "Groq API", "Tailwind CSS"],
     demo: "https://voice-text-app-nu.vercel.app",
     repo: "https://github.com/Jlbspyder/voice-text-app"
   },
-  {
-    id: 3,
-    name: "E-Commerce Platform",
-    image:  "/dessert-shop.png",
-    liveDemo: true,
-    privateCode: false,
-    description: "An e-commerce website where customers can browse, order and purchase desserts and snacks online, featuring secure authentication, PayPal payments and an admin dashboard for managing products and orders.",
-    stack: ["React", "JavaScript", "Redux Toolkit", "Node.js", "Express", "PayPal", "JWT"],
-    demo: " https://dessert-shop.onrender.com/",
-    repo: "https://github.com/Jlbspyder/Desserts-shop"
-  },
+  // {
+  //   id: 3,
+  //   name: "E-Commerce Platform",
+  //   image:  "/dessert-shop.png",
+  //   liveDemo: true,
+  //   privateCode: false,
+  //   description: "An e-commerce website where customers can browse, order and purchase desserts and snacks online, featuring secure authentication, PayPal payments and an admin dashboard for managing products and orders.",
+  //   stack: ["React", "JavaScript", "Redux Toolkit", "Node.js", "Express", "PayPal", "JWT"],
+  //   demo: " https://dessert-shop.onrender.com/",
+  //   repo: "https://github.com/Jlbspyder/Desserts-shop"
+  // },
     {
     id: 4,
     name: "Street Racing Game",
